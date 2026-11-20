@@ -77,3 +77,6 @@ crashlytics-build.properties
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ProBuilder editor preferences: Unity rewrites this automatically, so we do not track it
+/ProjectSettings/Packages/com.unity.probuilder/Settings.json
