@@ -5,6 +5,7 @@ using MazeGame.Data;
 using MazeGame.Enemy;
 using MazeGame.Level;
 using MazeGame.TopDown;
+using MazeGame.UI;
 using Unity.AI.Navigation;
 using Unity.AI.Navigation.Editor;
 using UnityEditor;
@@ -144,6 +145,8 @@ namespace MazeGame.EditorTools
 
             // ---- camera, NavMesh, done ----------------------------------------------------
             SetupCamera(layout, rows, player);
+            DisableExtraCameras(GameObject.FindGameObjectWithTag("MainCamera"));
+            SetupKeyPopup();
             BakeNavMesh();
 
             Undo.CollapseUndoOperations(undoGroup);
@@ -328,20 +331,65 @@ namespace MazeGame.EditorTools
         private static void HideOldGreybox(MazeLayout layout)
         {
             var hidden = new List<string>();
-            foreach (var r in Object.FindObjectsByType<MeshRenderer>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
+            var done = new HashSet<GameObject>();
+            foreach (var r in Object.FindObjectsByType<Renderer>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
             {
+                if (!(r is MeshRenderer) && !(r is SkinnedMeshRenderer)) continue;
                 var t = r.transform;
-                if (t.IsChildOf(layout.transform)) continue;
-                if (t.GetComponentInParent<KeyItem>(true) || t.GetComponentInParent<ExitDoor>(true) ||
-                    t.GetComponentInParent<ExitZone>(true) || t.GetComponentInParent<EnemyAI>(true) ||
-                    t.GetComponentInParent<CharacterController>(true) || t.GetComponentInParent<TopDownSprite>(true)) continue;
-                if (t.name == "ExitDoor" || t.CompareTag("Player") || t.GetComponentInParent<Canvas>(true)) continue;
-                Undo.RecordObject(r.gameObject, "Build 2D Maze");
-                r.gameObject.SetActive(false);
-                hidden.Add(r.name);
+                if (t.IsChildOf(layout.transform) || IsGameplay(t)) continue;
+
+                // A 3D model dropped into the scene (.blend / .fbx) is switched off as a whole,
+                // including the camera and lights Unity imported with it.
+                GameObject target = r.gameObject;
+                var root = PrefabUtility.GetOutermostPrefabInstanceRoot(r.gameObject);
+                if (root != null && PrefabUtility.GetPrefabAssetType(root) == PrefabAssetType.Model && !IsGameplay(root.transform))
+                    target = root;
+                if (!done.Add(target) || !target.activeSelf) continue;
+
+                Undo.RecordObject(target, "Build 2D Maze");
+                target.SetActive(false);
+                hidden.Add(target == r.gameObject ? target.name : target.name + " (3D model)");
             }
             if (hidden.Count > 0)
-                Debug.Log($"[MazeBuilder] Switched off {hidden.Count} old greybox object(s): {string.Join(", ", hidden)}");
+                Debug.Log($"[MazeBuilder] Switched off {hidden.Count} old greybox / 3D model object(s): {string.Join(", ", hidden)}");
+        }
+
+        private static bool IsGameplay(Transform t)
+        {
+            return t.GetComponentInParent<KeyItem>(true) || t.GetComponentInParent<ExitDoor>(true) ||
+                   t.GetComponentInParent<ExitZone>(true) || t.GetComponentInParent<EnemyAI>(true) ||
+                   t.GetComponentInParent<CharacterController>(true) || t.GetComponentInParent<TopDownSprite>(true) ||
+                   t.GetComponentInParent<Canvas>(true) || t.CompareTag("Player") || t.name == "ExitDoor";
+        }
+
+        /// <summary>Only the Main Camera may render; any other camera (e.g. one imported inside a
+        /// .blend model) would take over the Game view.</summary>
+        private static void DisableExtraCameras(GameObject mainCam)
+        {
+            foreach (var cam in Object.FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            {
+                if (mainCam != null && cam.gameObject == mainCam) continue;
+                if (cam.targetTexture != null) continue;        // render-texture cameras (minimaps etc.) are fine
+                if (!cam.enabled) continue;
+                Undo.RecordObject(cam, "Build 2D Maze");
+                cam.enabled = false;
+                Debug.Log($"[MazeBuilder] Disabled extra camera '{cam.name}' (only the Main Camera should render).");
+            }
+        }
+
+        /// <summary>Esther's "You found a key!" KeyPanel is visible from the start; make it pop up
+        /// only when a key is collected.</summary>
+        private static void SetupKeyPopup()
+        {
+            var panel = Object.FindObjectsByType<RectTransform>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+                              .FirstOrDefault(t => t.name == "KeyPanel");
+            if (panel == null || panel.parent == null) return;
+            var host = panel.parent.gameObject;
+            var popup = host.GetComponent<KeyFoundPopup>();
+            if (popup == null) popup = Undo.AddComponent<KeyFoundPopup>(host);
+            var so = new SerializedObject(popup);
+            so.FindProperty("panel").objectReferenceValue = panel.gameObject;
+            so.ApplyModifiedProperties();
         }
 
         /// <summary>Moving objects must not be baked into the NavMesh (they would cut holes in it).</summary>
