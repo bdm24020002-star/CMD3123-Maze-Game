@@ -1,2 +1,20 @@
 fileFormatVersion: 2
 guid: db49d7034a2e66f4e96fac1cf35a5938
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - musicSource: {instanceID: 0}
+  - sfxSource: {instanceID: 0}
+  - mixer: {instanceID: 0}
+  - levelMusic: {fileID: 8300000, guid: 45e4924168b256c47813e21575546c9d, type: 3}
+  - keyPickup: {fileID: 8300000, guid: efc25c6ef29867a4c8e340fe5c7f59aa, type: 3}
+  - doorOpen: {instanceID: 0}
+  - levelWon: {fileID: 8300000, guid: c2e24e93a0759c04f90c939477d2cfae, type: 3}
+  - levelLost: {fileID: 8300000, guid: fa083141d24fc0347a9dabafb29824d5, type: 3}
+  - lowResourceWarning: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
