@@ -1,0 +1,830 @@
+fileFormatVersion: 2
+guid: 7fe155ed68397ec44a7e74780d6b479f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4884129479877889696
+    second: MUSHROOM HOUSE 1_0
+  - first:
+      213: 6031144496746301943
+    second: MUSHROOM HOUSE 1_1
+  - first:
+      213: -6165405907655911545
+    second: MUSHROOM HOUSE 1_2
+  - first:
+      213: 2594429985019014641
+    second: MUSHROOM HOUSE 1_3
+  - first:
+      213: 8958732152922353979
+    second: MUSHROOM HOUSE 1_4
+  - first:
+      213: 4307235229205876968
+    second: MUSHROOM HOUSE 1_5
+  - first:
+      213: 1465693941870207477
+    second: MUSHROOM HOUSE 1_6
+  - first:
+      213: -4973409926518231036
+    second: MUSHROOM HOUSE 1_7
+  - first:
+      213: 3176945274798689201
+    second: MUSHROOM HOUSE 1_8
+  - first:
+      213: 2776234449393106526
+    second: MUSHROOM HOUSE 1_9
+  - first:
+      213: 4415308576935891314
+    second: MUSHROOM HOUSE 1_10
+  - first:
+      213: -7033001878449948297
+    second: MUSHROOM HOUSE 1_11
+  - first:
+      213: 2264129816413026732
+    second: MUSHROOM HOUSE 1_12
+  - first:
+      213: 3383680145461810574
+    second: MUSHROOM HOUSE 1_13
+  - first:
+      213: 7646393924971802270
+    second: MUSHROOM HOUSE 1_14
+  - first:
+      213: 7220958746837288583
+    second: MUSHROOM HOUSE 1_15
+  - first:
+      213: 391985592939230673
+    second: MUSHROOM HOUSE 1_16
+  - first:
+      213: -8911125016449813162
+    second: MUSHROOM HOUSE 1_17
+  - first:
+      213: 2494668935718428255
+    second: MUSHROOM HOUSE 1_18
+  - first:
+      213: 6584735940623113701
+    second: MUSHROOM HOUSE 1_19
+  - first:
+      213: -6199898302687519688
+    second: MUSHROOM HOUSE 1_20
+  - first:
+      213: -3587495150732253593
+    second: MUSHROOM HOUSE 1_21
+  - first:
+      213: -8751757564382930710
+    second: MUSHROOM HOUSE 1_22
+  - first:
+      213: -3668138327518721696
+    second: MUSHROOM HOUSE 1_23
+  - first:
+      213: 4349436076219773001
+    second: MUSHROOM HOUSE 1_24
+  - first:
+      213: 2385874335445536521
+    second: MUSHROOM HOUSE 1_25
+  - first:
+      213: 74997347825675279
+    second: MUSHROOM HOUSE 1_26
+  - first:
+      213: -3367106794926512055
+    second: MUSHROOM HOUSE 1_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1195
+        height: 1246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0617dd28d16183cb0800000000000000
+      internalID: -4884129479877889696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_1
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1236
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f98d9527fde2b350800000000000000
+      internalID: 6031144496746301943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_2
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1220
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78713122ef3107aa0800000000000000
+      internalID: -6165405907655911545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_3
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1202
+        width: 69
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd2ea35354410420800000000000000
+      internalID: 2594429985019014641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_4
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1197
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31becc7d6fc35c70800000000000000
+      internalID: 8958732152922353979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_5
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1216
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e05dd8ce9f56cb30800000000000000
+      internalID: 4307235229205876968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_6
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1199
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1ad92efd0375410800000000000000
+      internalID: 1465693941870207477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_7
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1182
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400ba77a506eafab0800000000000000
+      internalID: -4973409926518231036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_8
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1202
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb4b3f25e6c61c20800000000000000
+      internalID: 3176945274798689201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_9
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1201
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e3749c58a278620800000000000000
+      internalID: 2776234449393106526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_10
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1189
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271dff5e1c3564d30800000000000000
+      internalID: 4415308576935891314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_11
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 920
+        width: 106
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779f552dd02c56e90800000000000000
+      internalID: -7033001878449948297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_12
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 861
+        width: 108
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca93ba8721ecb6f10800000000000000
+      internalID: 2264129816413026732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 871
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e851bcf2a2f35fe20800000000000000
+      internalID: 3383680145461810574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_14
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 847
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e26ae23c27d1a60800000000000000
+      internalID: 7646393924971802270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_15
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 833
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7868cf2d8bff53460800000000000000
+      internalID: 7220958746837288583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 831
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5b638e1dc907500800000000000000
+      internalID: 391985592939230673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 833
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655796db203555480800000000000000
+      internalID: -8911125016449813162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_18
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 810
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ed2b10e28de9220800000000000000
+      internalID: 2494668935718428255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_19
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 776
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed9698537ea16b50800000000000000
+      internalID: 6584735940623113701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_20
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 544
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c53c8975985f9a0800000000000000
+      internalID: -6199898302687519688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_21
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 554
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766ea23fa28a63ec0800000000000000
+      internalID: -3587495150732253593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_22
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 525
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae81e9e2dd28b8680800000000000000
+      internalID: -8751757564382930710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 394
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069404130a7281dc0800000000000000
+      internalID: -3668138327518721696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_24
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 60
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9403958211d4c5c30800000000000000
+      internalID: 4349436076219773001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_25
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 39
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90fc3f231145c1120800000000000000
+      internalID: 2385874335445536521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_26
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 9
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cee34c0b17a0100800000000000000
+      internalID: 74997347825675279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUSHROOM HOUSE 1_27
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 22
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948e99fa532a541d0800000000000000
+      internalID: -3367106794926512055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
