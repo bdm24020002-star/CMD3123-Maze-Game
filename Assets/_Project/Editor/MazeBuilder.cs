@@ -147,6 +147,7 @@ namespace MazeGame.EditorTools
             SetupCamera(layout, rows, player);
             DisableExtraCameras(GameObject.FindGameObjectWithTag("MainCamera"));
             SetupKeyPopup();
+            WireHud();
             BakeNavMesh();
 
             Undo.CollapseUndoOperations(undoGroup);
@@ -375,6 +376,32 @@ namespace MazeGame.EditorTools
                 cam.enabled = false;
                 Debug.Log($"[MazeBuilder] Disabled extra camera '{cam.name}' (only the Main Camera should render).");
             }
+        }
+
+        /// <summary>Fills in HUD references that are empty: the timer text inside TimerPanel, and the
+        /// panel behind Message Text (InstructionPanel) so the HUD hides the whole box, not just the text.</summary>
+        private static void WireHud()
+        {
+            var hud = Object.FindFirstObjectByType<HUDController>(FindObjectsInactive.Include);
+            if (hud == null) return;
+            var so = new SerializedObject(hud);
+            var timer = so.FindProperty("timerText");
+            if (timer.objectReferenceValue == null)
+            {
+                var panel = Object.FindObjectsByType<RectTransform>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+                                  .FirstOrDefault(t => t.name == "TimerPanel");
+                var text = panel != null ? panel.GetComponentInChildren<TMPro.TMP_Text>(true) : null;
+                if (text != null) { timer.objectReferenceValue = text; Debug.Log($"[MazeBuilder] HUD Timer Text -> {panel.name}/{text.name}"); }
+            }
+            var message = so.FindProperty("messageText").objectReferenceValue as Component;
+            var msgPanel = so.FindProperty("messagePanel");
+            if (message != null && msgPanel.objectReferenceValue == null && message.transform.parent != null
+                && message.transform.parent.GetComponent<Canvas>() == null)
+            {
+                msgPanel.objectReferenceValue = message.transform.parent.gameObject;
+                Debug.Log($"[MazeBuilder] HUD Message Panel -> {message.transform.parent.name}");
+            }
+            so.ApplyModifiedProperties();
         }
 
         /// <summary>Esther's "You found a key!" KeyPanel is visible from the start; make it pop up
