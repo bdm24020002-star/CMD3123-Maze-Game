@@ -11185,7 +11185,7 @@ MonoBehaviour:
   levelMusic: {fileID: 0}
   keyPickup: {fileID: 0}
   doorOpen: {fileID: 0}
-  levelWon: {fileID: 0}
+  levelWon: {fileID: 8300000, guid: c2e24e93a0759c04f90c939477d2cfae, type: 3}
   levelLost: {fileID: 0}
   lowResourceWarning: {fileID: 0}
   lowResourceThreshold: 0.2
