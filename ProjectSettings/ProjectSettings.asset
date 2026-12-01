@@ -16,7 +16,7 @@ PlayerSettings:
   productName: CDM3123 Assignment
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
-  m_SplashScreenBackgroundColor: {r: 0.2784314, g: 0.2784314, b: 0.2784314, a: 1}
+  m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
   m_ShowUnitySplashScreen: 1
   m_ShowUnitySplashLogo: 1
   m_SplashScreenOverlayOpacity: 0.801
@@ -41,9 +41,7 @@ PlayerSettings:
     height: 1
   m_SplashScreenLogos:
   - logo: {fileID: 10404, guid: 0000000000000000f000000000000000, type: 0}
-    duration: 2
-  - logo: {fileID: -6773287395661432627, guid: b0ab06af18a9ceb4dac55741f5dd3f8a, type: 3}
-    duration: 5.092
+    duration: 2.25
   m_VirtualRealitySplashScreen: {fileID: 2800000, guid: 5ad16ea9db592fe4585da978f9c448ef, type: 3}
   m_HolographicTrackingLossScreen: {fileID: 0}
   defaultScreenWidth: 1024
