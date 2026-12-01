@@ -1,12 +1,60 @@
-# CMD3123 Maze Game
+# Puddle's Way Home
 
-A 3D third-person maze game in Unity (C#) for CMD3123 Fundamentals of Game Development.
-Find the keys, open the exit, and escape before your resource runs out, while an enemy hunts you.
+**A cozy top-down maze adventure made in Unity by Five Keys Studio.**
+
+Puddle the goose has wandered far from home. Explore each maze, collect the 3 hidden keys to unlock the gate, and get Puddle home before the enemy catches up!
+
+## 🎬 Gameplay demo
+
+[▶️ Watch the demo video](https://github.com/bdm24020002-star/CMD3123-Maze-Game/releases/latest) (YouTube link coming soon)
+
+## ⬇️ Download and play (Windows)
+
+1. Go to the [latest release](https://github.com/bdm24020002-star/CMD3123-Maze-Game/releases/latest).
+2. Download **PuddlesWayHome_Windows.zip** and unzip it.
+3. Double-click **PuddlesWayHome.exe**. If Windows SmartScreen appears, click **More info > Run anyway**.
+
+## 🎮 How to play
+
+| Action | Keys |
+| --- | --- |
+| Move | **W A S D** or **Arrow keys** |
+| Pause | **Esc** |
+| Skip splash video | Any key |
+
+- Collect all **3 keys** in each level to open the exit gate.
+- Avoid the enemy. If it catches you, you lose and can restart.
+- Finish a level to unlock the next one in **Levels** on the main menu.
+- Your time, keys and best time are saved for each level.
+
+## 🗺️ Levels
+
+| Level | Season |
+| --- | --- |
+| Level 1 | Summer 🌿 |
+| Level 2 | Autumn 🍂 |
+| Level 3 | Winter ❄️ |
+
+## 👥 Five Keys Studio
+
+| Member | Role |
+| --- | --- |
+| Kevin | Lead, level design and integration |
+| Nicole | Gameplay and enemy AI |
+| Esther | UI, art and platform |
+| Grace | Art and levels |
+| Shi Chee | Audio and media |
+
+Made with Unity 6 (URP) and C# for **CMD3123 Fundamentals of Game Development** (2026).
+
+---
+
+# Developer guide
+
+How the team set up and works on the Unity project.
 
 **Team:** Kevin (lead / integrator), Nicole (gameplay), Esther (systems / UI / platform), Grace (3D art), Shi Chee (audio / media)
 **Due:** Wed 2 Dec 2026 · **Feature freeze:** Sat 28 Nov 2026
-
----
 
 ## 1. One-time setup (Kevin only)
 
