@@ -1,20 +1,16 @@
 using UnityEngine;
-using UnityEngine.EventSystems;
 
-public class HoldButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
+public class holdbutton : MonoBehaviour
 {
-    // 供外部读取当前是否正在按住
-    public bool isPressed { get; private set; }
-
-    // 手指按下时触发
-    public void OnPointerDown(PointerEventData eventData)
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
     {
-        isPressed = true;
+        
     }
 
-    // 手指抬起时触发
-    public void OnPointerUp(PointerEventData eventData)
+    // Update is called once per frame
+    void Update()
     {
-        isPressed = false;
+        
     }
 }
