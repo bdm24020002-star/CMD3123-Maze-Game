@@ -1492,6 +1492,7 @@ GameObject:
   - component: {fileID: 153317179}
   - component: {fileID: 153317178}
   - component: {fileID: 153317177}
+  - component: {fileID: 153317184}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -1547,7 +1548,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 153317176}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e9f6903375e39c842b0598793648ea72, type: 3}
   m_Name: 
@@ -1663,6 +1664,31 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &153317184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 153317176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 135e6f57bfd896d4da7ed5bf69604c94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MazeGame.Enemy.AStarEnemy
+  maze: {fileID: 2143298637}
+  player: {fileID: 755660928}
+  patrolPoints: []
+  wallMask:
+    serializedVersion: 2
+    m_Bits: 0
+  catchDistance: 1.5
+  eyeHeight: 6
+  repathInterval: 0.3
+  showPathGizmos: 1
+  logTrackingDiagnostics: 1
+  wanderWhenPlayerLost: 1
+  lastSeenSpeedMultiplier: 1.35
 --- !u!1 &163048929
 GameObject:
   m_ObjectHideFlags: 0
@@ -3455,8 +3481,8 @@ Transform:
   m_GameObject: {fileID: 431458434}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.1, z: -10}
-  m_LocalScale: {x: 36, y: 0.2, z: 2}
+  m_LocalPosition: {x: 17.4305, y: -0.1, z: -10}
+  m_LocalScale: {x: 1.1376, y: 0.2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 712609690}
@@ -7914,6 +7940,7 @@ GameObject:
   - component: {fileID: 920012224}
   - component: {fileID: 920012223}
   - component: {fileID: 920012227}
+  - component: {fileID: 920012228}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -8046,6 +8073,50 @@ MonoBehaviour:
   clampToBounds: 1
   boundsMin: {x: -19, y: -14}
   boundsMax: {x: 19, y: 14}
+--- !u!114 &920012228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 920012222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &921884982
 GameObject:
   m_ObjectHideFlags: 0
@@ -10559,9 +10630,9 @@ MonoBehaviour:
   musicSource: {fileID: 547959127}
   sfxSource: {fileID: 1069698717}
   mixer: {fileID: 0}
-  levelMusic: {fileID: 8300000, guid: 3f113ada4edfc56419d2c89becf4212d, type: 3}
+  levelMusic: {fileID: 8300000, guid: e647120ff0dc8564b82b62b0b35601ac, type: 3}
   keyPickup: {fileID: 8300000, guid: efc25c6ef29867a4c8e340fe5c7f59aa, type: 3}
-  doorOpen: {fileID: 8300000, guid: e644a3db326de9046b52f4726ec371ed, type: 3}
+  doorOpen: {fileID: 8300000, guid: 6b68ec25f18f05e4288ff3df53c1b2dd, type: 3}
   levelWon: {fileID: 8300000, guid: c2e24e93a0759c04f90c939477d2cfae, type: 3}
   levelLost: {fileID: 8300000, guid: fa083141d24fc0347a9dabafb29824d5, type: 3}
   lowResourceWarning: {fileID: 0}
