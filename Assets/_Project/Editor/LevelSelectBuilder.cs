@@ -131,6 +131,9 @@ namespace MazeGame.EditorTools
             var keys = Text("KeysText", card.transform, 171f + dx, 777f, 98f, 30f, "0/3", 18f, TextAlignmentOptions.MidlineLeft, smallFont);
             var best = Text("BestTimeText", card.transform, 512f + dx, 777f, 105f, 30f, "--:--", 18f, TextAlignmentOptions.MidlineRight, smallFont);
 
+            // Picture of the level's maze in the green box (below the locked cover, so a locked level hides it).
+            Thumbnail(card.transform, scene, 334.5f + dx, 427f);
+
             // Invisible click area over Esther's PLAY button.
             var play = HitArea("PlayButton", card.transform, 338f + dx, 911f, 470f, 92f);
             UnityEventTools.AddStringPersistentListener(play.onClick,
@@ -190,6 +193,7 @@ namespace MazeGame.EditorTools
             Stretch((RectTransform)open.transform);
             Sprite(open.transform, "Card", LoadSprite(Dir + "Rectangle 7.png"), cx, 623.5f, 660f, 879f, CardColor);
             Sprite(open.transform, "Picture", LoadSprite(Dir + "Rectangle 15.png"), cx + 0.5f, 427f, 461f, 262f, Letterbox);
+            Thumbnail(open.transform, "Level3", cx + 0.5f, 427f);
             Sprite(open.transform, "Title", LoadSprite(Dir + "Level 3.png"), 1342f + 121.5f, 640f, 243f, 54.5f, Brown);
             Sprite(open.transform, "InfoBox", LoadSprite(Dir + "Rectangle 13.png"), cx, 759f, 470f, 83f, Color.white);
             Sprite(open.transform, "KeysLabel", LoadSprite(Dir + "KEYS.png"), cx - 192f, 737.5f, 44f, 13f, Brown);
@@ -297,6 +301,29 @@ namespace MazeGame.EditorTools
             Place((RectTransform)go.transform, cx, cy, w, h);
             var img = go.AddComponent<Image>();
             img.color = color;
+            img.raycastTarget = false;
+        }
+
+        /// <summary>
+        /// The level's maze picture (made by MazeGame > Menu > Capture Level Thumbnails), clipped to
+        /// the rounded shape of Esther's green picture box. Skipped if no picture exists yet.
+        /// </summary>
+        private static void Thumbnail(Transform parent, string scene, float cx, float cy)
+        {
+            var picture = AssetDatabase.LoadAssetAtPath<Sprite>($"{LevelThumbnailCapture.ThumbDir}/{scene}.png");
+            if (picture == null) return;
+
+            var maskGo = NewUI("Thumbnail", parent);
+            Place((RectTransform)maskGo.transform, cx, cy, 461f, 262f);
+            var maskImg = maskGo.AddComponent<Image>();
+            maskImg.sprite = LoadSprite(Dir + "Rectangle 15.png");   // rounded box = clip shape
+            maskImg.raycastTarget = false;
+            maskGo.AddComponent<Mask>().showMaskGraphic = false;
+
+            var picGo = NewUI("Picture", maskGo.transform);
+            Stretch((RectTransform)picGo.transform);
+            var img = picGo.AddComponent<Image>();
+            img.sprite = picture;
             img.raycastTarget = false;
         }
 
