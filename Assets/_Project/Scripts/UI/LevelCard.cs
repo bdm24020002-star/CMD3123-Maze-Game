@@ -30,6 +30,8 @@ namespace MazeGame.UI
         [SerializeField] private Button playButton;
         [Tooltip("Shown while the level is locked.")]
         [SerializeField] private GameObject lockedOverlay;
+        [Tooltip("Optional: shown only while the level is unlocked (used when the art is painted locked).")]
+        [SerializeField] private GameObject unlockedOverlay;
         [SerializeField] private TMP_Text keysText;
         [SerializeField] private TMP_Text bestTimeText;
 
@@ -46,6 +48,7 @@ namespace MazeGame.UI
             bool open = IsUnlocked;
             if (playButton != null) playButton.interactable = open;
             if (lockedOverlay != null) lockedOverlay.SetActive(!open);
+            if (unlockedOverlay != null) unlockedOverlay.SetActive(open);
 
             bool done = IsCompleted;
             if (keysText != null) keysText.text = $"{(done ? keysRequired : 0)}/{keysRequired}";
