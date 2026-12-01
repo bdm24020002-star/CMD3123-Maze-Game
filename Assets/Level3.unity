@@ -9384,7 +9384,7 @@ MonoBehaviour:
   stepClips: []
   stepInterval: 0.4
   sprintStepInterval: 0.25
-  loopClip: {fileID: 8300000, guid: 8bca00218e97fd042bea52de9c1b8a85, type: 3}
+  loopClip: {fileID: 8300000, guid: 1effbb06dc4fe26489572a2daed47426, type: 3}
   sprintPitch: 1.3
   volume: 0.6
   moveThreshold: 0.2
@@ -12038,6 +12038,7 @@ MonoBehaviour:
   winPanel: {fileID: 122741005}
   losePanel: {fileID: 1910493643}
   winSummaryText: {fileID: 1407489562}
+  fillEndScreenStats: 1
 --- !u!114 &1023218408
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13105,6 +13106,7 @@ MonoBehaviour:
   winPanel: {fileID: 1173260503}
   losePanel: {fileID: 1152583899}
   winSummaryText: {fileID: 1146210834}
+  fillEndScreenStats: 1
 --- !u!114 &1085717898
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15437,7 +15439,7 @@ MonoBehaviour:
   musicSource: {fileID: 547959127}
   sfxSource: {fileID: 1069698717}
   mixer: {fileID: 0}
-  levelMusic: {fileID: 8300000, guid: e647120ff0dc8564b82b62b0b35601ac, type: 3}
+  levelMusic: {fileID: 8300000, guid: fe174ea72e476ed4a862d09fcd37d69a, type: 3}
   keyPickup: {fileID: 8300000, guid: efc25c6ef29867a4c8e340fe5c7f59aa, type: 3}
   doorOpen: {fileID: 8300000, guid: 6b68ec25f18f05e4288ff3df53c1b2dd, type: 3}
   levelWon: {fileID: 8300000, guid: c2e24e93a0759c04f90c939477d2cfae, type: 3}
