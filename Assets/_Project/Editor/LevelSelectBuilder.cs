@@ -91,14 +91,7 @@ namespace MazeGame.EditorTools
             BuildCard(frame.transform, controller, "Level1", "Level 1", 0f, true, null, bigFont, smallFont, pill, infoBox, thumb, circle, lockIcon);
             BuildCard(frame.transform, controller, "Level2", "Level 2", CardOffset, false,
                 "UNLOCK AFTER COMPLETE LEVEL 1", bigFont, smallFont, pill, infoBox, thumb, circle, lockIcon);
-            // Level 3 is drawn locked in the mock-up and has no scene yet, so it needs no button.
-            // Re-write its painted hint in the same font and position as Level 2's, so both cards match.
-            const float card3 = 1235f; // Level 3 card's horizontal offset from Level 1 in the mock-up
-            var level3 = NewUI("Level3Card", frame.transform);
-            Stretch((RectTransform)level3.transform);
-            Sprite(level3.transform, "LockedInfo", infoBox, 338f + card3, 759f, 470f, 83f, Letterbox);
-            Text("UnlockHint", level3.transform, 326f + card3, 757f, 430f, 40f, "UNLOCK AFTER COMPLETE LEVEL 2", 18f,
-                TextAlignmentOptions.MidlineLeft, smallFont);
+            BuildLevel3Card(frame.transform, controller, bigFont, smallFont, infoBox);
 
             // Make the menu's "level" button open the panel.
             var levelButton = FindButton("level");
@@ -168,6 +161,56 @@ namespace MazeGame.EditorTools
             so.FindProperty("alwaysUnlocked").boolValue = alwaysUnlocked;
             so.FindProperty("playButton").objectReferenceValue = play;
             so.FindProperty("lockedOverlay").objectReferenceValue = locked;
+            so.FindProperty("keysText").objectReferenceValue = keys;
+            so.FindProperty("bestTimeText").objectReferenceValue = best;
+            so.ApplyModifiedPropertiesWithoutUndo();
+        }
+
+        /// <summary>
+        /// Level 3 is painted LOCKED in Esther's mock-up. While locked we only re-write its hint
+        /// (to match Level 2's font). Once Level 2 is won, an "unlocked" look built from Esther's
+        /// own pieces (cream card, green picture, white info box, yellow PLAY) is shown on top.
+        /// </summary>
+        private static void BuildLevel3Card(Transform frame, MainMenuController controller,
+            TMP_FontAsset bigFont, TMP_FontAsset smallFont, Sprite infoBox)
+        {
+            const float cx = 1573f;   // Level 3 card centre in the mock-up
+            var card = NewUI("Level3Card", frame);
+            Stretch((RectTransform)card.transform);
+
+            // Locked look: Esther's painted card, with the hint re-written like Level 2's.
+            var locked = NewUI("Locked", card.transform);
+            Stretch((RectTransform)locked.transform);
+            Sprite(locked.transform, "LockedInfo", infoBox, cx, 759f, 470f, 83f, Letterbox);
+            Text("UnlockHint", locked.transform, cx - 12f, 757f, 430f, 40f, "UNLOCK AFTER COMPLETE LEVEL 2", 18f,
+                TextAlignmentOptions.MidlineLeft, smallFont);
+
+            // Unlocked look, built from Esther's pieces (all drawn at 2x, shown at half size).
+            var open = NewUI("Unlocked", card.transform);
+            Stretch((RectTransform)open.transform);
+            Sprite(open.transform, "Card", LoadSprite(Dir + "Rectangle 7.png"), cx, 623.5f, 660f, 879f, CardColor);
+            Sprite(open.transform, "Picture", LoadSprite(Dir + "Rectangle 15.png"), cx + 0.5f, 427f, 461f, 262f, Letterbox);
+            Sprite(open.transform, "Title", LoadSprite(Dir + "Level 3.png"), 1342f + 121.5f, 640f, 243f, 54.5f, Brown);
+            Sprite(open.transform, "InfoBox", LoadSprite(Dir + "Rectangle 13.png"), cx, 759f, 470f, 83f, Color.white);
+            Sprite(open.transform, "KeysLabel", LoadSprite(Dir + "KEYS.png"), cx - 192f, 737.5f, 44f, 13f, Brown);
+            Sprite(open.transform, "BestTimeLabel", LoadSprite(Dir + "BEST TIME.png"), cx + 180.5f, 737.5f, 91.5f, 13f, Brown);
+            var keys = Text("KeysText", open.transform, cx - 167f, 777f, 98f, 30f, "0/3", 18f, TextAlignmentOptions.MidlineLeft, smallFont);
+            var best = Text("BestTimeText", open.transform, cx + 174f, 777f, 105f, 30f, "--:--", 18f, TextAlignmentOptions.MidlineRight, smallFont);
+            Sprite(open.transform, "PlayPill", LoadSprite(Dir + "Rectangle 17.png"), cx, 911f, 470f, 94f, CardColor);
+            Sprite(open.transform, "PlayLabel", LoadSprite(Dir + "PLAY.png"), cx, 905f, 102.5f, 33f, Brown);
+            var play = HitArea("PlayButton", open.transform, cx, 911f, 470f, 92f);
+            UnityEventTools.AddStringPersistentListener(play.onClick,
+                new UnityAction<string>(controller.OnLoadLevelButton), "Level3");
+
+            var lc = card.AddComponent<LevelCard>();
+            var so = new SerializedObject(lc);
+            so.FindProperty("sceneName").stringValue = "Level3";
+            so.FindProperty("levelName").stringValue = "Level 3";
+            so.FindProperty("keysRequired").intValue = 3;
+            so.FindProperty("alwaysUnlocked").boolValue = false;
+            so.FindProperty("playButton").objectReferenceValue = play;
+            so.FindProperty("lockedOverlay").objectReferenceValue = locked;
+            so.FindProperty("unlockedOverlay").objectReferenceValue = open;
             so.FindProperty("keysText").objectReferenceValue = keys;
             so.FindProperty("bestTimeText").objectReferenceValue = best;
             so.ApplyModifiedPropertiesWithoutUndo();
