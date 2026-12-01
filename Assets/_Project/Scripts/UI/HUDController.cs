@@ -22,6 +22,10 @@ namespace MazeGame.UI
         [SerializeField] private TMP_Text messageText;
         [SerializeField] private float messageDuration = 2.5f;
         [SerializeField] private string allKeysMessage = "All keys found! The exit is open.";
+        [Tooltip("Optional. The panel/background behind Message Text; shown and hidden together with it.")]
+        [SerializeField] private GameObject messagePanel;
+        [Tooltip("Show the Message Text that is already typed in the scene (e.g. the instructions) when the level starts.")]
+        [SerializeField] private bool showStartMessage = true;
 
         private Coroutine messageRoutine;
 
@@ -51,7 +55,11 @@ namespace MazeGame.UI
                     resourceBar.gameObject.SetActive(gm.Level != null && gm.Level.useResource);
             }
 
-            if (messageText != null) messageText.gameObject.SetActive(false);
+            if (messageText != null)
+            {
+                if (showStartMessage && !string.IsNullOrWhiteSpace(messageText.text)) ShowMessage(messageText.text);
+                else SetMessageVisible(false);
+            }
             UpdateTimer(0f);
         }
 
@@ -94,9 +102,15 @@ namespace MazeGame.UI
         private IEnumerator MessageRoutine(string message)
         {
             messageText.text = message;
-            messageText.gameObject.SetActive(true);
+            SetMessageVisible(true);
             yield return new WaitForSecondsRealtime(messageDuration);
-            messageText.gameObject.SetActive(false);
+            SetMessageVisible(false);
+        }
+
+        private void SetMessageVisible(bool visible)
+        {
+            if (messageText != null) messageText.gameObject.SetActive(visible);
+            if (messagePanel != null) messagePanel.SetActive(visible);
         }
     }
 }

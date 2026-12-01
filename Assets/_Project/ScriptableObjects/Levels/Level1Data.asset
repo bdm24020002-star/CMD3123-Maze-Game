@@ -21,7 +21,7 @@ MonoBehaviour:
   useResource: 0
   resourceMax: 100
   resourceDrainPerSecond: 1
-  enemyEnabled: 0
+  enemyEnabled: 1
   enemyPatrolSpeed: 2
   enemyChaseSpeed: 4.5
   enemyDetectRange: 10
