@@ -6784,6 +6784,7 @@ GameObject:
   - component: {fileID: 755660929}
   - component: {fileID: 755660934}
   - component: {fileID: 755660933}
+  - component: {fileID: 755660935}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -6967,6 +6968,26 @@ MonoBehaviour:
   drawHeight: 2.65
   sortingOrder: 10
   hideMeshRenderers: 1
+--- !u!114 &755660935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 755660927}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c669886535d6c724f88e6cc67956ed00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MazeGame.Audio.PlayerFootsteps
+  stepClips: []
+  stepInterval: 0.4
+  sprintStepInterval: 0.25
+  loopClip: {fileID: 0}
+  sprintPitch: 1.3
+  volume: 0.6
+  moveThreshold: 0.2
+  output: {fileID: 0}
 --- !u!1 &778795855
 GameObject:
   m_ObjectHideFlags: 0
@@ -10515,6 +10536,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1298701804}
   - component: {fileID: 1298701803}
+  - component: {fileID: 1298701805}
   m_Layer: 0
   m_Name: Audio
   m_TagString: Untagged
@@ -10561,6 +10583,21 @@ Transform:
   - {fileID: 547959128}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1298701805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1298701802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f8edcce23e278f4b94b5fb9bc43c51a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MazeGame.Audio.UIClickSound
+  clickClip: {fileID: 0}
+  volume: 0.8
+  output: {fileID: 0}
 --- !u!1 &1303819556
 GameObject:
   m_ObjectHideFlags: 0
