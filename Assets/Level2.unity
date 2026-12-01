@@ -1387,7 +1387,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1023218407}
         m_TargetAssemblyTypeName: MazeGame.UI.ScreenController, Assembly-CSharp
-        m_MethodName: OnRestartButton
+        m_MethodName: OnMenuButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -11510,7 +11510,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 283bc84ae7d499c4b8bfa589381c21d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MazeGame.Core.GameManager
-  levelData: {fileID: 11400000, guid: 48b37866ad13a074b899693773176730, type: 2}
+  levelData: {fileID: 11400000, guid: e8ffabbbc58f8d8c7d9cba70ceeaa2bd, type: 2}
   mainMenuScene: MainMenu
 --- !u!4 &1066526960
 Transform:
@@ -16902,7 +16902,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1023218407}
         m_TargetAssemblyTypeName: MazeGame.UI.ScreenController, Assembly-CSharp
-        m_MethodName: OnNextButton
+        m_MethodName: OnMenuButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -17782,7 +17782,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1023218407}
         m_TargetAssemblyTypeName: MazeGame.UI.ScreenController, Assembly-CSharp
-        m_MethodName: OnNextButton
+        m_MethodName: OnRestartButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

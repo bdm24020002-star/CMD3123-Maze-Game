@@ -12665,7 +12665,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1023218407}
         m_TargetAssemblyTypeName: MazeGame.UI.ScreenController, Assembly-CSharp
-        m_MethodName: OnNextButton
+        m_MethodName: OnMenuButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -13433,7 +13433,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1023218407}
         m_TargetAssemblyTypeName: MazeGame.UI.ScreenController, Assembly-CSharp
-        m_MethodName: OnNextButton
+        m_MethodName: OnRestartButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
