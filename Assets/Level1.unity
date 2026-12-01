@@ -7341,6 +7341,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMobileController
   joystick: {fileID: 1192589403}
+  boostButtonObject: {fileID: 735860108}
   normalSpeed: 5
   boostSpeed: 9
   turnSpeed: 720
@@ -9157,6 +9158,7 @@ MonoBehaviour:
   winPanel: {fileID: 122741005}
   losePanel: {fileID: 1910493643}
   winSummaryText: {fileID: 1407489562}
+  fillEndScreenStats: 1
 --- !u!114 &1023218408
 MonoBehaviour:
   m_ObjectHideFlags: 0
