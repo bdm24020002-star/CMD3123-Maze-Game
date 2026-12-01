@@ -241,7 +241,9 @@ namespace MazeGame.EditorTools
         {
             var importer = AssetImporter.GetAtPath(path) as TextureImporter;
             if (importer == null) { Debug.LogWarning($"[LevelSelect] Missing image: {path}"); return null; }
-            if (importer.textureType != TextureImporterType.Sprite || importer.spriteImportMode != SpriteImportMode.Single)
+            // Only convert plain textures. NEVER change an image that is already a Sprite
+            // (e.g. Single -> Multiple): other scenes point at its sprites and would lose them.
+            if (importer.textureType != TextureImporterType.Sprite)
             {
                 importer.textureType = TextureImporterType.Sprite;
                 importer.spriteImportMode = SpriteImportMode.Single;
@@ -249,7 +251,8 @@ namespace MazeGame.EditorTools
                 importer.mipmapEnabled = false;
                 importer.SaveAndReimport();
             }
-            return AssetDatabase.LoadAssetAtPath<Sprite>(path);
+            var sprites = System.Linq.Enumerable.ToArray(System.Linq.Enumerable.OfType<Sprite>(AssetDatabase.LoadAllAssetsAtPath(path)));
+            return sprites.Length > 0 ? sprites[0] : null;
         }
 
         private static GameObject NewUI(string name, Transform parent)

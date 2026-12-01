@@ -18,8 +18,19 @@ namespace MazeGame.UI
         [SerializeField] private GameObject pausePanel;
         [SerializeField] private GameObject winPanel;
         [SerializeField] private GameObject losePanel;
-        [Tooltip("Optional text on the win panel, e.g. \"3 stars - 01:24\".")]
+        [Tooltip("Optional text on the win panel, e.g. \"3 stars - 01:24\". Only used when Fill End Screen Stats is off.")]
         [SerializeField] private TMP_Text winSummaryText;
+        [Tooltip("Fill the Win/Lose screen boxes (level name, time, keys, best time) with real results.")]
+        [SerializeField] private bool fillEndScreenStats = true;
+
+        private void Awake()
+        {
+            // Add the results filler to the Win and Lose panels in every level automatically,
+            // so nobody has to add it by hand in each scene.
+            if (!fillEndScreenStats) return;
+            if (winPanel != null && winPanel.GetComponent<EndScreenStats>() == null) winPanel.AddComponent<EndScreenStats>();
+            if (losePanel != null && losePanel.GetComponent<EndScreenStats>() == null) losePanel.AddComponent<EndScreenStats>();
+        }
 
         private void OnEnable()
         {
@@ -51,7 +62,9 @@ namespace MazeGame.UI
             if (winPanel != null) winPanel.SetActive(state == GameState.Won);
             if (losePanel != null) losePanel.SetActive(state == GameState.Lost);
 
-            if (state == GameState.Won && winSummaryText != null && GameManager.Instance != null)
+            // The old one-line summary would overwrite the panel's title ("Yayyyy!!"), so it only
+            // runs when the results boxes are not being filled.
+            if (!fillEndScreenStats && state == GameState.Won && winSummaryText != null && GameManager.Instance != null)
             {
                 float t = GameManager.Instance.ElapsedTime;
                 int stars = GameManager.Instance.GetStars();

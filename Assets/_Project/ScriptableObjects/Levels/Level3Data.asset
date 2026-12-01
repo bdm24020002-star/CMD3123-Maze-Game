@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Level3Data
   m_EditorClassIdentifier: Assembly-CSharp::MazeGame.Data.LevelData
   levelName: Level 3
-  nextSceneName: 
+  nextSceneName: ThanksForPlaying
   keysRequired: 3
   timeLimitSeconds: 0
   threeStarTime: 90
