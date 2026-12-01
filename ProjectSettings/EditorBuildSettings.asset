@@ -14,6 +14,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Level2.unity
     guid: 2cbdccaab93a158439a988cc50364811
+  - enabled: 1
+    path: Assets/Level3.unity
+    guid: a95d6401acf9da541991522eed37c9b3
+  - enabled: 1
+    path: Assets/ThanksForPlaying.unity
+    guid: d9d6b47b796deb1449ac8ab84e9c4a93
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
